@@ -1,0 +1,27 @@
+.TH HSH 1 "December 2026" "Simple Shell" "User Commands"
+.SH NAME
+hsh \- simple UNIX command interpreter
+.SH SYNOPSIS
+.B ./hsh
+.SH DESCRIPTION
+Simple Shell is a UNIX command interpreter
+developed in C for Holberton School.
+Its features are implemented incrementally.
+.SH USAGE
+Interactive mode:
+.PP
+.B ./hsh
+.PP
+Non-interactive mode:
+.PP
+.B echo "/bin/ls" | ./hsh
+.SH COMPILATION
+gcc -Wall -Werror -Wextra -pedantic -std=gnu89 *.c -o hsh
+.SH AUTHORS
+Fatimah Alsalman
+.br
+Nood Alshalwi
+.SH SEE ALSO
+.BR sh (1),
+.BR fork (2),
+.BR execve (2)
